@@ -1,0 +1,42 @@
+{
+	"name": "n8n-nodes-neshan",
+	"version": "0.1.0",
+	"description": "Geocode addresses and reverse geocode coordinates with Neshan in n8n",
+	"license": "MIT",
+	"homepage": "https://github.com/cjseej/n8n-nodes-neshan",
+	"author": {
+		"name": "Sajjad Dastgerdi",
+		"email": "dastgerdi.dev@gmail.com"
+	},
+	"keywords": ["n8n-community-node-package"],
+	"scripts": {
+		"build": "n8n-node build",
+		"build:watch": "tsc --watch",
+		"dev": "n8n-node dev",
+		"lint": "n8n-node lint",
+		"lint:fix": "n8n-node lint --fix",
+		"test": "node --test tests/reverse-geocode.test.cjs tests/geocode.test.cjs"
+	},
+	"files": [
+		"dist/credentials/NeshanApi.credentials.{js,d.ts,js.map}",
+		"dist/nodes/Neshan/Neshan.node.{js,d.ts,js.map}",
+		"dist/nodes/Neshan/neshan.svg",
+		"dist/nodes/Neshan/neshan.dark.svg"
+	],
+	"n8n": {
+		"n8nNodesApiVersion": 1,
+		"strict": true,
+		"credentials": ["dist/credentials/NeshanApi.credentials.js"],
+		"nodes": ["dist/nodes/Neshan/Neshan.node.js"]
+	},
+	"devDependencies": {
+		"@n8n/node-cli": "1.5.3",
+		"eslint": "9.32.0",
+		"n8n-workflow": "3.4.2",
+		"prettier": "3.6.2",
+		"typescript": "5.9.2"
+	},
+	"peerDependencies": {
+		"n8n-workflow": "*"
+	}
+}

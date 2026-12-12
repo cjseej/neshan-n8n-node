@@ -1,0 +1,14 @@
+{
+	"items": [
+		{
+			"location": { "latitude": 35.6997, "longitude": 51.3371 },
+			"city": "تهران",
+			"province": "تهران",
+			"unMatchedTerm": ""
+		},
+		{
+			"location": { "latitude": 35.6999, "longitude": 51.3373 },
+			"city": "تهران"
+		}
+	]
+}

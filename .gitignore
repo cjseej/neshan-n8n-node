@@ -1,0 +1,10 @@
+node_modules/
+/package-lock.json
+/*.tgz
+dist/
+coverage/
+.n8n/
+.env
+.env.*
+*.log
+*.local.json
